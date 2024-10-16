@@ -104,14 +104,14 @@ export default function Footer() {
 							<Grid.Column mobile={16} tablet={6} computer={6} className={style.InfoWrapper}>
 
 								<div style={{ position: "relative", overflow: "hidden", marginBottom: 20, borderRadius: 20 }}>
-									<iframe title="map" src="https://yandex.com.tr/map-widget/v1/org/gurkan_botanik/106574189522/?ll=27.637204%2C38.192187&z=13" width={isMobile ? "400" : "500"} height={isMobile ? "500" : "400"} style={{ position: "relative" }}></iframe>
+									<iframe title="map" src="https://yandex.com.tr/map-widget/v1/org/gurkan_botanik/106574189522/?ll=27.637204%2C38.192187&z=13" width={isMobile ? "350" : "500"} height={isMobile ? "500" : "400"} style={{ position: "relative" }}></iframe>
 								</div>
 
 							</Grid.Column>
 						</Grid.Row>
 					</Grid>
 				</Container>
-				<div style={{ display: "flex", justifyContent: "center", cursor: "pointer", marginLeft: 30, marginRight: 30 }} onClick={() => window.open("https://wa.me/905417793098", "_blank")}>Bu site Ege Çetiner tarafından yapılmıştır. Yazılım çözümleri için tıklayınız.</div>
+				<div style={{ display: "flex", justifyContent: "center", cursor: "pointer", marginLeft: 50, marginRight: 50 }} onClick={() => window.open("https://wa.me/905417793098", "_blank")}>Bu site Ege Çetiner tarafından yapılmıştır. Yazılım çözümleri için tıklayınız.</div>
 			</div>
 		</footer>
 
