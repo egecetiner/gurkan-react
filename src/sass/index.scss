@@ -1,0 +1,33 @@
+@import 'variables';
+@import 'mixins';
+
+/* DEV NOTE:: All usable variables are exported into the SASS index for use in JS files. 
+
+Use import syntax to bring object into .js file:
+--> import Sass from 'sass'
+
+If needed, log object to see available variables:
+--> console.log({Sass})
+
+Then access sass variable:
+--> Sass.color_primary
+
+
+*/
+
+/**       @media BREAKPOINTS GUIDE
+    -------------------------------------
+    --> mobile_sm    || 0px - 499px
+    --> mobile       || 0px - 767px
+    --> mobile_lg    || 500px - 767px
+    --> tablet_max   || 0px - 990px
+    --> tablet       || 768px - 990px
+    --> cpu_sm       || 991px - 1199px
+    --> cpu          || 991px - 1399px
+    --> cpu_m        || 1200px - 1399px
+    --> tablet_min   || 768px +
+    --> cpu_min      || 991px +
+    --> cpu_lg       || 1200px +
+    --> widescreen   || 1400px +
+    -------------------------------------
+*/

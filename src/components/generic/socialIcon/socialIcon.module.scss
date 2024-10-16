@@ -1,0 +1,74 @@
+@import 'sass';
+
+.Wrapper {
+	@include flex-center-center;
+
+	&,
+	svg {
+		transition: 0.17s;
+	}
+
+	//••••••••••
+	// SIZING
+	//••••••••••
+	&[data-size='small'],
+	&[data-size='sm'] {
+		$sm: 20px;
+		width: $sm;
+		height: $sm;
+
+		svg {
+			font-size: calc(#{$sm} - 4px);
+		}
+	}
+
+	&[data-size='default'] {
+		$de: 30px;
+		width: $de;
+		height: $de;
+
+		svg {
+			font-size: calc(#{$de} - 4px);
+		}
+	}
+
+	&[data-size='large'],
+	&[data-size='lg'] {
+		$lg: 40px;
+		width: $lg;
+		height: $lg;
+		svg {
+			font-size: calc(#{$lg} - 4px);
+		}
+	}
+
+	//••••••••••••••
+	// COLORS
+	//••••••••••••••
+	&[data-color='light'] {
+		svg {
+			color: white !important;
+		}
+	}
+
+	&[data-color='primary'] {
+		svg {
+			color: map-get($colors, color_primary) !important;
+		}
+	}
+
+	&[data-color='secondary'] {
+		svg {
+			color: map-get($colors, color_secondary) !important;
+		}
+	}
+
+	&:hover {
+		cursor: pointer;
+		transform: scale(1.04);
+
+		svg {
+			color: map-get($colors, color_secondary) !important;
+		}
+	}
+}

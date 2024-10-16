@@ -1,0 +1,24 @@
+@import 'sass';
+
+.Wrapper {
+	width: 100%;
+	margin: 0 10px;
+	border: 2px solid map-get($colors, color_primary);
+	border-radius: $borders_small_radius;
+
+	.Header {
+		padding: 12px 5px;
+		background-color: map-get($colors, color_primary);
+		border-top-left-radius: calc(#{$borders_small_radius - 5px});
+		border-top-right-radius: calc(#{$borders_small_radius - 5px});
+
+		h3 {
+			text-align: center;
+			color: white;
+		}
+	}
+
+	.Content {
+		padding: 20px 30px;
+	}
+}
