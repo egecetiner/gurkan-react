@@ -26,9 +26,6 @@ import mascotThumRight250 from "./Logo.png";
 import mascotArmsCrossed1000 from "./Logo.png";
 import mascotArmsCrossedCutoff1000 from "./Logo.png";
 
-// --> Property Cleanup
-import mascotCleanup1000 from "./branding/masc_barrow_right_1000.PNG";
-
 //•••••••••••••••••••••••••
 // --> LAYOUT
 //•••••••••••••••••••••••••
@@ -78,7 +75,6 @@ export {
   curveGraphicTopLG,
   mascotArmsCrossed1000,
   mascotArmsCrossedCutoff1000,
-  mascotCleanup1000,
   mascotDisc,
   mascotOne250,
   mascotOne500,

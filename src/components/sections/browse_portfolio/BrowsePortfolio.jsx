@@ -30,12 +30,12 @@ export default function PortfolioBrowse() {
 				{portfolioItems.map((item, i) =>
 					activeFilters.length > 0 && !BrowseFilters.itemHasActiveTag(activeFilters, item.services) ? null : (
 						<ArticleCard
-							key={`${item.slug.current}_${i}`}
-							to={`${OUR_WORK}/${item.slug.current}`}
+							key={`${item.slug?.current}_${i}`}
+							to={`${OUR_WORK}/${item.slug?.current}`}
 							title={item.title}
 							backgroundImage={item.photos[0].asset.url}
 							summary={item.shortSummary}
-							linkText='See Work'
+							linkText='Detaylı İncele'
 						/>
 					)
 				)}

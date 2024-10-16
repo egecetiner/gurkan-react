@@ -9,7 +9,7 @@ import ViewWrapper from './ViewWrapper';
 export default function VideosPage() {
 	return (
 		<ViewWrapper>
-			<PageHeader title='Videos' sub='Watch us work & get inspired' image={backgroundHouse} imgPos='bottom' />
+			<PageHeader title='Videolar' sub='Bizi izleyin ve ilham alın!' image={backgroundHouse} imgPos='bottom' />
 			<BrowseVideos />
 		</ViewWrapper>
 	);

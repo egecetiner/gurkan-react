@@ -10,8 +10,6 @@ export { default as SocialIcon } from './generic/socialIcon/SocialIcon.jsx';
 export { default as Loading } from './generic/loading/Loading.jsx';
 export { default as Slider } from './generic/slider/Slider.jsx';
 
-export * from './formComponents/';
-
 //••••••••••••••••
 // PRESENTATIONAL
 //••••••••••••••••
@@ -28,6 +26,8 @@ export { default as CustomerReview } from './presentational/customerReview/Custo
 export { default as BrowseFilters } from './presentational/browseFilters/BrowseFilters.jsx';
 
 export { default as EstimateForm } from './presentational/estimateForm/EstimateForm.jsx';
+// Estimate Request
+export { default as EstimateFormSection } from './sections/estimate_formSection/EstimateFormSection.jsx';
 //•••••••••••••••••
 // PAGE SECTIONS
 //•••••••••••••••••
@@ -35,9 +35,6 @@ export { default as EstimateForm } from './presentational/estimateForm/EstimateF
 // About
 export { default as AboutHeaderSection } from './sections/about_header/AboutHeader.jsx';
 export { default as AboutBioSection } from './sections/about_bio/AboutBioSection.jsx';
-
-// Estimate Request
-export { default as EstimateFormSection } from './sections/estimate_formSection/EstimateFormSection.jsx';
 
 // Home
 export { default as HomeLandingSection } from './sections/home_landing/HomeLanding.jsx';

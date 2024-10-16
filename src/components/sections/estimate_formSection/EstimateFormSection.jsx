@@ -5,7 +5,7 @@ import React from 'react';
 import { Container } from 'semantic-ui-react';
 
 // --> Project Imports
-import { EstimateForm } from 'components';
+import { EstimateForm } from "../../../components";
 
 // --> Component Imports
 import Style from './estimateFormSection.module.scss';

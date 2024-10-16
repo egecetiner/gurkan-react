@@ -6,19 +6,21 @@ import { Container, Grid } from 'semantic-ui-react';
 
 // --> Project Imports
 import { Loading } from 'components';
+import { fetchVideos } from 'groq';
+import { checkSeshStorageAddIfNeeded } from 'util';
 
 // -->  Component Imports
 import Style from './browseVideos.module.scss';
 
 export default function BrowseVideosSection() {
+	const [videos, setVideos] = React.useState(null);
 	const [videoWidth, setVideoWidth] = React.useState(null);
-	const videos = [
-		{
-			"title": "How to Clean & Trim Hedges on Stairway",
-			"embed": "J0fmmVnc1-g&t=103s"
-		}
-	]
+
 	const colRef = React.useRef();
+
+	React.useEffect(() => {
+		checkSeshStorageAddIfNeeded('fmlc__videoBrowse', setVideos, fetchVideos);
+	}, []);
 
 	React.useEffect(() => {
 		if (colRef && !videoWidth) {
@@ -36,7 +38,8 @@ export default function BrowseVideosSection() {
 					{!videos ? (
 						<Loading size='small' />
 					) : videos.length === 0 ? (
-						<p style={{ minHeight: '300px' }}>No videos yet. Check back soon!</p>
+						<p style={{ minHeight: '300px' }}>Henüz video yok. Lütfen yakında tekrar kontrol edin!
+						</p>
 					) : (
 						videos.map((vid, i) => {
 							let vidID = vid.embed ? vid.embed.split('watch?v=')[1] : '';

@@ -2,7 +2,7 @@
 import { BrowserRouter as Router } from 'react-router-dom';
 
 // --> Project Imports
-import { Navbar } from './components';
+import { Navbar } from "./components";
 import { Pages } from './pages';
 import './app.scss';
 
