@@ -24,14 +24,21 @@ export default function Footer() {
 	const [youtube, setYoutube] = useState("")
 
 	React.useEffect(() => {
-		window.addEventListener('resize', (e) => {
-			if (document.documentElement.clientWidth < 500) {
-				if (!isMobile) setIsMobile(true);
-			} else {
-				if (isMobile) setIsMobile(false);
-			}
-		});
-	});
+		const handleResize = () => {
+			// Ekran genişliği 600'den büyükse isMobile'ı false yap
+			setIsMobile(window.innerWidth < 600);
+		};
+
+		window.addEventListener('resize', handleResize);
+
+		// İlk boyut kontrolü
+		handleResize();
+
+		// Temizlik işlemi
+		return () => {
+			window.removeEventListener('resize', handleResize);
+		};
+	}, []);
 
 	React.useEffect(() => {
 		checkSeshStorageAddIfNeeded(
