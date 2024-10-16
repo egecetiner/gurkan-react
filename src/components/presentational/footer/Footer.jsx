@@ -97,7 +97,7 @@ export default function Footer() {
 										{yandex && <SocialIcon link={yandex} margin='0 4px' type={'yandex'} />}
 										{instagram && <SocialIcon link={instagram} margin='0 4px' type={'instagram'} />}
 										{youtube && <SocialIcon link={youtube} margin='0 4px' type={'youtube'} />}
-										{number && <SocialIcon link={`tel:${number}`} margin='0 4px' type={'wp'} />}
+										{number && <SocialIcon link={`https://wa.me/${number}`} margin='0 4px' type={'wp'} />}
 									</div>
 								</div>
 							</Grid.Column>
