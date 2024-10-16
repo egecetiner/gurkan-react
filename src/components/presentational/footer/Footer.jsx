@@ -11,8 +11,7 @@ import { LEAF } from 'icons';
 import { HOME, ESTIMATE } from 'routes';
 // --> Component Imports
 import style from './footer.module.scss';
-import { intFromPx } from 'util';
-import Style from '../../generic/slider/slider.module.scss';
+
 import { fetchGeneralInfo } from 'groq';
 import { checkSeshStorageAddIfNeeded } from 'util';
 
@@ -26,7 +25,7 @@ export default function Footer() {
 
 	React.useEffect(() => {
 		window.addEventListener('resize', (e) => {
-			if (document.documentElement.clientWidth < intFromPx(Style.bp_mobile_lg)) {
+			if (document.documentElement.clientWidth < 500) {
 				if (!isMobile) setIsMobile(true);
 			} else {
 				if (isMobile) setIsMobile(false);
