@@ -155,47 +155,48 @@ export function fetchPortfolioItem(slug) {
     );
 }
 
-//---------
-// --> ARTICLES
-//---------
-
-// Get All Articles
-export function fetchArticles() {
+export function fetchProducts() {
     return sanityClient.fetch(
-        `*[_type == 'article']{
-            title,
-            slug,
+        `*[_type == 'product']{
+            title, 
             shortSummary,
-            tags[]->{
-                title
-            },
-            mainImage{
+            slug,
+            photos[]{
                 asset->{
                     url,
                     _id
                 }
-            }
+            },
+            productType[]->{
+                title,
+                slug
+            },
         }`
     );
 }
 
-// Get Single Article
-export function fetchArticleTemplateContent(slug) {
+export function fetchProduct(slug) {
     return sanityClient.fetch(
         `*[slug.current == $slug][0]{
-            title,
+            title, 
             subtitle,
-            body,
             slug,
-            tags{
-                title
-            },
-            mainImage{
+            shortSummary,
+            photos[]{
                 asset->{
                     url,
                     _id
                 }
-            }
+            },
+            faqs[]->{
+                question,
+                answer
+            },
+            productType[]->{
+                title,
+                slug
+            },
+            body
         }`,
         { slug }
     );
@@ -269,7 +270,19 @@ export function fetchProfLawncareContent() {
             title,
             subtitle,
             body,
-            sectionPicture{
+            link
+        }`
+    );
+}
+
+export function fetchComments() {
+    return sanityClient.fetch(
+        `*[_type == 'comments'][0]{
+            title,
+            subtitle,
+            comment,
+            name,
+              mainImage{
                 asset->{
                     url,
                     _id

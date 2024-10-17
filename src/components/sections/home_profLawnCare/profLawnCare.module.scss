@@ -14,7 +14,7 @@
 
 			@media #{map-get($media, tablet_max)} {
 				padding-top: 50px;
-				padding-bottom: 400px !important;
+				padding-bottom: 50px !important;
 			}
 
 			.Content {
@@ -49,6 +49,7 @@
 				}
 
 				@media #{map-get($media, mobile_sm)} {
+
 					p,
 					h1,
 					h3 {
@@ -75,15 +76,19 @@
 			@media #{map-get($media, mobile)} {
 				width: 330px;
 			}
+
 			@media #{map-get($media, tablet)} {
 				width: 340px !important;
 			}
+
 			@media #{map-get($media, cpu_sm)} {
 				width: 22vw !important;
 			}
+
 			@media #{map-get($media, cpu_m)} {
 				width: 24vw !important;
 			}
+
 			@media #{map-get($media, widescreen)} {
 				width: 310px !important;
 			}
@@ -95,14 +100,14 @@
 
 		.CircleImage {
 			position: relative;
-			height: 0;
-			padding-bottom: 100%;
+			min-height: 300px;
+			padding-left: 5%;
 			z-index: 11;
 			background-size: cover;
 			position: center;
 		}
 
-		.CircleImage,
+
 		.Circle {
 			border-radius: 100%;
 			box-shadow: 7px 5px 26px rgba(0, 0, 0, 0.25);
@@ -122,6 +127,7 @@
 			z-index: 10;
 			background-color: map-get($colors, color_primaryPale);
 		}
+
 		.CircleTwo {
 			bottom: -120px;
 			right: -320px;
@@ -130,6 +136,7 @@
 		}
 
 		@media #{map-get($media, tablet_max)} {
+
 			.CircleOne,
 			.CircleTwo {
 				display: none;

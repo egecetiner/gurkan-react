@@ -1,32 +1,30 @@
 export default {
 	name: 'sectionProfLawncare',
-	title: 'Section - HomeBanner',
+	title: 'Ana sayfa Ürünlerimiz Bölümü',
 	type: 'document',
 	fields: [
 		{
 			name: 'title',
-			title: 'Section Title',
+			title: 'Başlık',
 			type: 'string',
 			validation: (Rule) => Rule.required().max(25),
 		},
 		{
 			name: 'subtitle',
-			title: 'Section Subtitle',
+			title: 'Alt Başlık',
+			type: 'string',
+			validation: (Rule) => Rule.required().max(50),
+		},
+		{
+			name: 'link',
+			title: 'Youtube Video Linki',
 			type: 'string',
 			validation: (Rule) => Rule.required().max(50),
 		},
 		{
 			name: 'body',
-			title: 'Bio Summary',
+			title: 'İçerik',
 			type: 'blockContent',
-		},
-		{
-			name: 'sectionPicture',
-			title: 'Section Image',
-			type: 'image',
-			options: {
-				hotspot: true,
-			},
-		},
+		}
 	],
 };

@@ -1,23 +1,23 @@
 export default {
 	name: 'portfolioItem',
-	title: 'CMS - Portfolio',
+	title: 'Çalışmalarımız',
 	type: 'document',
 	fields: [
 		{
 			name: 'title',
-			title: 'Title',
+			title: 'Başlık',
 			type: 'string',
 			validation: (Rule) => Rule.required().max(30),
 		},
 		{
 			name: 'subtitle',
-			title: 'Subtitle',
+			title: 'Alt Başlık',
 			type: 'string',
 			validation: (Rule) => Rule.max(30),
 		},
 		{
 			name: 'shortSummary',
-			title: 'Short Summary',
+			title: 'Kısa Özet',
 			type: 'string',
 			validation: (Rule) => Rule.max(100),
 		},
@@ -29,30 +29,31 @@ export default {
 				source: 'title',
 				maxLength: 96,
 			},
+			validation: (Rule) => Rule.required()
 		},
 		{
 			name: 'photos',
-			title: 'Photos',
+			title: 'Fotoğraflar',
 			type: 'array',
 			of: [{ type: 'image' }],
 			validation: (Rule) => Rule.required().min(1).max(5),
 		},
 		{
 			name: 'faqs',
-			title: 'Frequently Asked Questions',
+			title: 'Sık Sorulan Sorular',
 			type: 'array',
 			of: [{ type: 'reference', to: { type: 'faq' } }],
 		},
 		{
 			name: 'services',
-			title: 'Services Provided',
+			title: 'Bu çalışma hangi hizmetleri içeriyor?',
 			type: 'array',
 			validation: (Rule) => Rule.required().min(1),
 			of: [{ type: 'reference', to: { type: 'service' } }],
 		},
 		{
 			name: 'body',
-			title: 'Body',
+			title: 'Açıklama',
 			type: 'blockContent',
 		},
 	],

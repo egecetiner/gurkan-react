@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 // import { Link } from 'react-router-dom';
 
 // --> Project Imports
-import { SERVICE, ABOUT_US, VIDEOS, OUR_WORK, HOME, ESTIMATE } from 'routes';
+import { SERVICE, ABOUT_US, VIDEOS, OUR_WORK, HOME, ESTIMATE, PRODUCTS } from 'routes';
 import { Button, Modal } from 'components';
 import { PHONE, LEAF } from 'icons';
 
@@ -72,6 +72,9 @@ export default function MobileNav({ services = [] }) {
 						</Link>
 						<Link toggle={toggleOpen} to={ABOUT_US}>
 							Hakkımızda
+						</Link>
+						<Link toggle={toggleOpen} to={PRODUCTS}>
+							Ürünlerimiz
 						</Link>
 						<Link.SectionLabel>Galeri</Link.SectionLabel>
 						<Link.SubLinkWrapper>

@@ -7,7 +7,7 @@ import { AnimatePresence } from 'framer-motion';
 
 // Project Imports
 import { scrollToTopOf } from 'util';
-import { HOME, ABOUT_US, OUR_WORK, VIDEOS, SERVICE, ESTIMATE } from 'routes';
+import { HOME, ABOUT_US, OUR_WORK, VIDEOS, SERVICE, ESTIMATE, PRODUCTS } from 'routes';
 import {
 	AboutPage,
 	EstimateRequestPage,
@@ -16,6 +16,8 @@ import {
 	ServiceTemplatePage,
 	BrowseVideosPage,
 	PortfolioItemTemplatePage,
+	Product,
+	Products
 } from './components';
 
 export default function AnimatedRoutes() {
@@ -32,6 +34,8 @@ export default function AnimatedRoutes() {
 				<Route exact path={OUR_WORK} element={<BrowsePortfolioPage />} />
 				<Route path={`${OUR_WORK}/:slug`} element={<PortfolioItemTemplatePage />} />
 				<Route exact path={ESTIMATE} element={<EstimateRequestPage />} />
+				<Route exact path={`${PRODUCTS}/:slug`} element={<Product />} />
+				<Route exact path={PRODUCTS} element={<Products />} />
 			</Routes>
 		</AnimatePresence>
 	);

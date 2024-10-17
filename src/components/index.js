@@ -44,6 +44,10 @@ export { default as ProfLawnCareSection } from './sections/home_profLawnCare/Pro
 export { default as PortfolioItemContent } from './sections/portfolioItem_content/PortfolioItemContent.jsx';
 export { default as BrowsePortfolio } from './sections/browse_portfolio/BrowsePortfolio.jsx';
 
+// Products
+export { default as ProductSection } from './sections/product/ProductSection.jsx';
+export { default as ProductsSection } from './sections/products/ProductsSection.jsx';
+
 // Service
 export { default as ServiceInfoSection } from './sections/service_info/ServiceInfo.jsx';
 

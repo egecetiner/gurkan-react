@@ -1,36 +1,36 @@
 export default {
 	name: 'general',
-	title: 'Admin - General Information',
+	title: 'Genel Bilgiler',
 	type: 'document',
 	fields: [
 		{
 			name: 'landingSlogan',
-			title: 'Landing Section Slogan',
+			title: 'Slogan',
 			type: 'string',
 		},
 		{
 			name: 'facebook',
-			title: 'Facebook URL',
+			title: 'Facebook Link',
 			type: 'url',
 		},
 		{
 			name: 'instagram',
-			title: 'Instagram URL',
+			title: 'Instagram Link',
 			type: 'url',
 		},
 		{
 			name: 'whatsapp',
-			title: 'Whatsapp Numara',
+			title: 'Whatsapp Numara +90.....',
 			type: 'string',
 		},
 		{
 			name: 'youtube',
-			title: 'YouTube URL',
+			title: 'YouTube Link',
 			type: 'url',
 		},
 		{
 			name: 'yandex',
-			title: 'Yandex URL',
+			title: 'Yandex Link',
 			type: 'url',
 		},
 	],

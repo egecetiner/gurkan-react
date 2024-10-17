@@ -7,7 +7,7 @@ import { motion } from 'framer-motion';
 // --> Project Imports
 import { motion_variants_nav } from 'util';
 import { Button } from 'components';
-import { VIDEOS, OUR_WORK, SERVICE, ABOUT_US, ESTIMATE, HOME } from 'routes';
+import { VIDEOS, OUR_WORK, SERVICE, ABOUT_US, ESTIMATE, HOME, PRODUCTS } from 'routes';
 import { LEAF, PHONE } from 'icons';
 
 // --> Component Imports
@@ -54,6 +54,7 @@ export default function DesktopNav({ services }) {
 				<div className={Style.CenterLinks}>
 					<RootLink to={HOME}>Ana Sayfa</RootLink>
 					<RootLink to={ABOUT_US}>Hakkımızda</RootLink>
+					<RootLink to={PRODUCTS}>Ürünlerimiz</RootLink>
 					<DropMenu
 						links={services
 							.map((s) =>

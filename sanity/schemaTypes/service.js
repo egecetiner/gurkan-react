@@ -1,23 +1,23 @@
 export default {
 	name: 'service',
-	title: 'CMS - Services',
+	title: 'Hizmetler',
 	type: 'document',
 	fields: [
 		{
 			name: 'title',
-			title: 'Title',
+			title: 'Başlık',
 			type: 'string',
 			validation: (Rule) => Rule.required().max(20),
 		},
 		{
 			name: 'subtitle',
-			title: 'Subtitle',
+			title: 'Altbaşlık',
 			type: 'string',
 			validation: (Rule) => Rule.max(40),
 		},
 		{
 			name: 'shortSummary',
-			title: 'Short Summary',
+			title: 'Kısa Özet',
 			type: 'string',
 			validation: (Rule) => Rule.required().max(150),
 		},
@@ -32,7 +32,7 @@ export default {
 		},
 		{
 			name: 'mainImage',
-			title: 'Main image',
+			title: 'Fotoğraf',
 			type: 'image',
 			validation: (Rule) => Rule.required(),
 			options: {
@@ -41,13 +41,13 @@ export default {
 		},
 		{
 			name: 'faqs',
-			title: 'FAQs',
+			title: 'Sık sorulan sorular',
 			type: 'array',
 			of: [{ type: 'reference', to: { type: 'faq' } }],
 		},
 		{
 			name: 'body',
-			title: 'Body',
+			title: 'Açıklama',
 			validation: (Rule) => Rule.required(),
 			type: 'blockContent',
 		},

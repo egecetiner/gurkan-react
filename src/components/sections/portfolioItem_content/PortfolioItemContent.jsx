@@ -26,7 +26,7 @@ export default function WorkTemplateContent({ portfolioItem }) {
 							computer={!portfolioItem.faqs || portfolioItem.faqs.length === 0 ? 16 : 10}
 							className={Style.Body}>
 							<div className={Style.ServicesProvidedContainer}>
-								<p>Services Provided</p>
+								<p>Sunulan Hizmetler</p>
 								<div className={Style.TagContainer}>
 									{portfolioItem.services.map((service, i) => (
 										<Link
@@ -43,7 +43,7 @@ export default function WorkTemplateContent({ portfolioItem }) {
 							<SanityBlockContent blocks={portfolioItem.body} />
 							<Link to={ESTIMATE}>
 								<Button selfCenter space='10xy' icon={MOWER} color='secondary'>
-							Fiyat alın
+									Fiyat alın
 								</Button>
 							</Link>
 						</Grid.Column>

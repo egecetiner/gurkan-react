@@ -39,6 +39,7 @@ import backgroundFamily from "./background_stock_family.jpg";
 import backgroundMowing from "./backgound_stock_mowing.jpg";
 import backgroundHouse from "./background_stock_home.jpg";
 import backgroundWorker from "./background_worker.jpg";
+import background1 from "./background1.webp";
 
 // --> STOCK PHOTOS
 import stockHouse from "./stock_house_1.jpg";
@@ -66,6 +67,7 @@ export {
   backgroundHouse,
   backgroundMowing,
   backgroundWorker,
+  background1,
   banner250,
   banner500,
   banner1000,

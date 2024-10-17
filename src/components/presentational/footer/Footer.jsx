@@ -14,6 +14,7 @@ import style from './footer.module.scss';
 
 import { fetchGeneralInfo } from 'groq';
 import { checkSeshStorageAddIfNeeded } from 'util';
+import { Map, Marker, APIProvider } from "@vis.gl/react-google-maps";
 
 export default function Footer() {
 	const [isMobile, setIsMobile] = React.useState(false);
@@ -103,10 +104,27 @@ export default function Footer() {
 							</Grid.Column>
 							<Grid.Column mobile={16} tablet={6} computer={6} className={style.InfoWrapper}>
 
-								<div style={{ position: "relative", overflow: "hidden", marginBottom: 20, borderRadius: 20 }}>
-									<iframe title="map" src="https://yandex.com.tr/map-widget/v1/org/gurkan_botanik/106574189522/?ll=27.637204%2C38.192187&z=13" width={isMobile ? "350" : "500"} height={isMobile ? "500" : "400"} style={{ position: "relative" }}></iframe>
-								</div>
 
+								<APIProvider apiKey={"AIzaSyD71dSLDQPkUA16-w4wlYrQU2nADlokJLE"}>
+									<Map
+										style={{
+											width: isMobile ? 350 : 500,
+											height: isMobile ? 400 : 400
+										}}
+										defaultZoom={14}
+										defaultCenter={{
+											lat: 38.209423,
+											lng: 27.638368,
+										}}
+										gestureHandling={"greedy"}
+									>
+										<Marker position={{
+											lat: 38.209423,
+											lng: 27.638368,
+										}} />
+									</Map>
+								</APIProvider>
+								{/* <iframe title="map" src="https://yandex.com.tr/map-widget/v1/org/gurkan_botanik/106574189522/?ll=27.637204%2C38.192187&z=13" width={isMobile ? "350" : "500"} height={isMobile ? "500" : "400"} style={{ position: "relative" }}></iframe> */}
 							</Grid.Column>
 						</Grid.Row>
 					</Grid>

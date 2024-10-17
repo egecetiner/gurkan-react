@@ -1,16 +1,16 @@
 export default {
 	name: 'video',
-	title: 'CMS - Youtube Videos',
+	title: 'Videolar',
 	type: 'document',
 	fields: [
 		{
 			name: 'title',
-			title: 'Video Title',
+			title: 'Açıklama',
 			type: 'string',
 		},
 		{
 			name: 'embed',
-			title: 'Youtube Video URL',
+			title: 'Youtube Video Linki',
 			type: 'string',
 		},
 	],

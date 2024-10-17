@@ -30,7 +30,6 @@ export default function BrowseVideosSection() {
 			setVideoWidth(colRef.current.clientWidth);
 		});
 	}, [videoWidth]);
-
 	return (
 		<Container as={'section'} className={Style.SectionWrapper}>
 			<Grid relaxed>

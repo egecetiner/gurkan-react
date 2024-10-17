@@ -1,21 +1,21 @@
 export default {
 	name: 'faq',
-	title: 'CMS - FAQs',
+	title: 'Sık Sorulan Sorular',
 	type: 'document',
 	fields: [
 		{
 			name: 'title',
-			title: 'FAQ Title',
+			title: 'Başlık',
 			type: 'string',
 		},
 		{
 			name: 'question',
-			title: 'Question',
+			title: 'Soru',
 			type: 'string',
 		},
 		{
 			name: 'answer',
-			title: 'Answer',
+			title: 'Cevap',
 			type: 'blockContent',
 		},
 	],

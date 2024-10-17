@@ -1,21 +1,21 @@
 export default {
 	name: 'about',
-	title: 'Page - About',
+	title: 'Hakkında',
 	type: 'document',
 	fields: [
 		{
 			name: 'headerText',
-			title: 'Header Text',
+			title: 'Başlık',
 			type: 'string',
 		},
 		{
 			name: 'bioHeader',
-			title: 'Bio Header',
+			title: 'Alt Başlık',
 			type: 'string',
 		},
 		{
 			name: 'bio',
-			title: 'Bio',
+			title: 'Yazı',
 			type: 'blockContent',
 		},
 	],
