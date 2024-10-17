@@ -8,7 +8,7 @@ import SanityBlockContent from '@sanity/block-content-to-react';
 
 // --> Project Imports
 import { Button } from '../../../components';
-import { ABOUT_US, PRODUCTS } from '../../../routes';
+import { PRODUCTS } from '../../../routes';
 
 // --> Component Imports
 import style from './profLawnCare.module.scss';
@@ -117,6 +117,6 @@ export default function ProfLawnCareSection() {
 					</Container>
 				</Container>
 			),
-		[content]
+		[content, isMobile]
 	);
 }

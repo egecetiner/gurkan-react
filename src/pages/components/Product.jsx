@@ -3,7 +3,7 @@ import React from 'react';
 import { useParams } from 'react-router-dom';
 
 // --> Project Imports
-import { Loading, ServicesSection, Slider, ProductSection } from 'components';
+import { Loading, Slider, ProductSection } from 'components';
 import { checkSeshStorageAddIfNeeded } from 'util';
 import { fetchProduct } from 'groq.js';
 import ViewWrapper from './ViewWrapper.jsx';
