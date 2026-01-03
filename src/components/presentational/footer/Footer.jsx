@@ -113,14 +113,14 @@ export default function Footer() {
 										}}
 										defaultZoom={14}
 										defaultCenter={{
-											lat: 38.209423,
-											lng: 27.638368,
+											lat: 38.2088229,
+											lng: 27.6281861,
 										}}
 										gestureHandling={"greedy"}
 									>
 										<Marker position={{
-											lat: 38.209423,
-											lng: 27.638368,
+											lat: 38.2088229,
+											lng: 27.6281861,
 										}} />
 									</Map>
 								</APIProvider>
