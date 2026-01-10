@@ -10,7 +10,7 @@ function App() {
 	return (
 		<div className='App' id='app'>
 			<Router>
-				<Navbar />
+				<Navbar/>
 				<Pages />
 			</Router>
 		</div>
